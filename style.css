@@ -1,6 +1,6 @@
 body{
     font-family: Arial, sans-serif;
-    background-color: rgb(211, 248, 246);
+    background-color: rgb(172, 169, 42);
     margin: 0%;
     text-align: center;
 }
@@ -11,7 +11,7 @@ body{
 
 
 h1{
-    color: #33490f;
+    color: #10501b;
     font-size: 40px;
     margin-bottom: 20px;
 }
@@ -19,6 +19,6 @@ h1{
 img{
     max-width: 300px;
     height: auto;
-    border: 3px solid #195f30;
+    border: 3px solid #b1afc5;
     border-radius: 10px;
 }
