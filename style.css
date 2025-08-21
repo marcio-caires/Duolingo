@@ -1,0 +1,24 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(211, 248, 246);
+    margin: 0%;
+    text-align: center;
+}
+
+.container{
+    margin-top: 50px;
+}
+
+
+h1{
+    color: #33490f;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+img{
+    max-width: 300px;
+    height: auto;
+    border: 3px solid #195f30;
+    border-radius: 10px;
+}
